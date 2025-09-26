@@ -1,0 +1,18 @@
+{
+  "network_type": "full",
+  "k_neighbors": 4,
+  "rewire_prob": 0.1,
+  "episode_length": 250,
+  "num_episodes": 1,
+  "total_agents": 2,
+  "network_matrix": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      0
+    ]
+  ]
+}

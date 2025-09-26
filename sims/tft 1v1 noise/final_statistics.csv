@@ -1,0 +1,3 @@
+agent_type,agent_id,final_score,cooperation_rate,mean_score,std_score,mean_cooperation,std_cooperation,rank,total_score,avg_score_per_round
+titfortat,0,2.432,0.544,2.412,0.020000000000000018,0.548,0.0040000000000000036,1,608.0,2.432
+titfortat,1,2.392,0.552,2.412,0.020000000000000018,0.548,0.0040000000000000036,2,598.0,2.392

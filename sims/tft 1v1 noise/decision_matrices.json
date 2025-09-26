@@ -1,0 +1,140 @@
+{
+  "individual_matrices": [
+    {
+      "agent_id": 0,
+      "agent_type": "titfortat",
+      "agent_previous_move": "cooperate",
+      "neighbors_previous_move": "cooperate",
+      "cooperation_rate": 1.0,
+      "defect_rate": 0.0,
+      "total_cases": 138,
+      "cooperation_count": 138,
+      "defect_count": 0,
+      "determinant": 1.0
+    },
+    {
+      "agent_id": 0,
+      "agent_type": "titfortat",
+      "agent_previous_move": "cooperate",
+      "neighbors_previous_move": "defect",
+      "cooperation_rate": 0.0,
+      "defect_rate": 1.0,
+      "total_cases": 111,
+      "cooperation_count": 0,
+      "defect_count": 111,
+      "determinant": -1.0
+    },
+    {
+      "agent_id": 0,
+      "agent_type": "titfortat",
+      "agent_previous_move": "defect",
+      "neighbors_previous_move": "cooperate",
+      "cooperation_rate": 1.0,
+      "defect_rate": 0.0,
+      "total_cases": 138,
+      "cooperation_count": 138,
+      "defect_count": 0,
+      "determinant": 1.0
+    },
+    {
+      "agent_id": 0,
+      "agent_type": "titfortat",
+      "agent_previous_move": "defect",
+      "neighbors_previous_move": "defect",
+      "cooperation_rate": 0.0,
+      "defect_rate": 1.0,
+      "total_cases": 111,
+      "cooperation_count": 0,
+      "defect_count": 111,
+      "determinant": -1.0
+    },
+    {
+      "agent_id": 1,
+      "agent_type": "titfortat",
+      "agent_previous_move": "cooperate",
+      "neighbors_previous_move": "cooperate",
+      "cooperation_rate": 1.0,
+      "defect_rate": 0.0,
+      "total_cases": 135,
+      "cooperation_count": 135,
+      "defect_count": 0,
+      "determinant": 1.0
+    },
+    {
+      "agent_id": 1,
+      "agent_type": "titfortat",
+      "agent_previous_move": "cooperate",
+      "neighbors_previous_move": "defect",
+      "cooperation_rate": 0.0,
+      "defect_rate": 1.0,
+      "total_cases": 114,
+      "cooperation_count": 0,
+      "defect_count": 114,
+      "determinant": -1.0
+    },
+    {
+      "agent_id": 1,
+      "agent_type": "titfortat",
+      "agent_previous_move": "defect",
+      "neighbors_previous_move": "cooperate",
+      "cooperation_rate": 1.0,
+      "defect_rate": 0.0,
+      "total_cases": 135,
+      "cooperation_count": 135,
+      "defect_count": 0,
+      "determinant": 1.0
+    },
+    {
+      "agent_id": 1,
+      "agent_type": "titfortat",
+      "agent_previous_move": "defect",
+      "neighbors_previous_move": "defect",
+      "cooperation_rate": 0.0,
+      "defect_rate": 1.0,
+      "total_cases": 114,
+      "cooperation_count": 0,
+      "defect_count": 114,
+      "determinant": -1.0
+    }
+  ],
+  "summary_matrix": [
+    {
+      "agent_previous_move": "cooperate",
+      "neighbors_previous_move": "cooperate",
+      "cooperation_rate": 1.0,
+      "total_cases": 273,
+      "cooperation_count": 273,
+      "defect_count": 0
+    },
+    {
+      "agent_previous_move": "cooperate",
+      "neighbors_previous_move": "defect",
+      "cooperation_rate": 0.0,
+      "total_cases": 225,
+      "cooperation_count": 0,
+      "defect_count": 225
+    },
+    {
+      "agent_previous_move": "defect",
+      "neighbors_previous_move": "cooperate",
+      "cooperation_rate": 1.0,
+      "total_cases": 273,
+      "cooperation_count": 273,
+      "defect_count": 0
+    },
+    {
+      "agent_previous_move": "defect",
+      "neighbors_previous_move": "defect",
+      "cooperation_rate": 0.0,
+      "total_cases": 225,
+      "cooperation_count": 0,
+      "defect_count": 225
+    }
+  ],
+  "determinant_summary": {
+    "metric": "summary_determinant",
+    "value": 0.0,
+    "matrix_values": "[1.0, 0.0, 1.0, 0.0]",
+    "num_agents": 2
+  }
+}
