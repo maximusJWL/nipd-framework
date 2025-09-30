@@ -118,11 +118,6 @@ dmypy.json
 # Pyre type checker
 .pyre/
 
-# Model checkpoints and weights
-*.pt
-*.pth
-*.ckpt
-
 # Logs
 *.log
 
